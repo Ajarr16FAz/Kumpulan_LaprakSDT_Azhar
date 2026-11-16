@@ -303,7 +303,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](ss-ungguided1.png)
+![Output Program 1](picprogram1.png)
 
 Unguided 1 membuat ADT Stack berbasis array yang menyimpan bilangan bulat, dibagi menjadi tiga file. File `stack.h` mendefinisikan `infotype` sebagai `int` dan struct `Stack` berisi array `info` berkapasitas 20 elemen serta variabel `top` sebagai penunjuk elemen teratas, lalu memuat prototype operasinya. File `stack.cpp` berisi implementasinya: `CreateStack` mengisi `top` dengan -1 sebagai tanda stack kosong, `push` menaikkan `top` lalu menyimpan nilai baru (dengan pengecekan jika stack penuh), `pop` mengambil nilai di `top` lalu menurunkannya (dengan pengecekan jika kosong), `printInfo` mencetak isi stack dari puncak ke dasar diawali tulisan `[TOP]`, dan `balikStack` membalik urutan isi stack dengan menukar elemen dari kedua ujung array. File `main1.cpp` kemudian menjalankan skenario berikut: push 3, 4, 8, pop (8 keluar), push 2, 1, pop (1 keluar), dan push 9, sehingga isi stack menjadi 3, 4, 2, 9 dari dasar ke puncak dan tercetak `[TOP] 9 2 4 3`. Setelah itu stack dibalik dengan `balikStack` dan tercetak lagi sebagai `[TOP] 3 4 2 9`. Fungsi `pushAscending` dan `getInputStream` pada file tersebut belum dipakai di unguided 1 karena itu untuk soal 2 dan 3.
 
@@ -359,7 +359,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](ss-ungguided3.png)
+![Output Program 2](picprogram2.png)
 
 File `main3.cpp` adalah program utama untuk unguided 3 yang menguji prosedur `getInputStream`, yaitu prosedur yang mengisi stack dari input yang diketik pengguna. Program diawali dengan mencetak "Hello world!" dan membuat stack kosong lewat `CreateStack`. Setelah itu `getInputStream` dipanggil, sehingga program berhenti menunggu pengguna mengetik deretan angka, misalnya `4729601`. Di dalam prosedur tersebut, setiap karakter dibaca satu per satu dengan `cin.get()` sampai pengguna menekan ENTER, dan setiap karakter yang berupa digit diubah menjadi angka lalu di-push ke stack. Karena digit yang dimasukkan terakhir berada di puncak, `printInfo` mencetak urutan terbalik dari input, yaitu `[TOP] 1 0 6 9 2 7 4`. Terakhir, program menuliskan "balik stack", memanggil `balikStack` untuk membalik isi stack, dan mencetaknya lagi sebagai `[TOP] 4 7 2 9 6 0 1`, yang urutannya kembali sama seperti angka yang diketik pengguna.
 
