@@ -766,7 +766,7 @@ Kode tersebut merupakan program utama (`main.cpp`) yang digunakan untuk menguji 
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1]((ss/Unguided1.png))
+![Screenshot Output Unguided 1_1](ss/Unguided1.png)
 
 ### 2. (Buatlah fungsi untuk menghitung jumlah node dengan fungsi berikut. ➢ fungsi hitungJumlahNode( root:address ) : integer /* fungsi mengembalikan integer banyak node yang ada di dalam BST*/ ➢ fungsi hitungTotalInfo( root:address, start:integer ) : integer /* fungsi mengembalikan jumlah (total) info dari node-node yang ada di dalam BST*/ ➢ fungsi hitungKedalaman( root:address, start:integer ) : integer )
 
