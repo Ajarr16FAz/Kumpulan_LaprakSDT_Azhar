@@ -39,8 +39,6 @@ Abstract Data Type (ADT) mengelompokkan tipe data beserta operasi-operasinya dal
 - `queue.cpp`: berisi implementasi seluruh operasi.
 - `main.cpp`: program utama yang memakai ADT tersebut.
 
-Pemisahan ini membuat kode lebih rapi dan mudah dipakai ulang. Konsekuensinya, semua file `.cpp` harus dikompilasi bersamaan agar tidak muncul error `undefined reference` saat proses linking.
-
 ## Guided 
 
 ### 1. queue.h
