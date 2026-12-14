@@ -1730,9 +1730,9 @@ int main()
 ### Output Unguided 2 :
 
 ##### Output 2
-![Screenshot Output Unguided 2](ss/unguided2)
-![Screenshot Output Unguided 2](ss/unguided3)
-![Screenshot Output Unguided 2](ss/unguided4)
+![Screenshot Output Unguided 2](ss/unguided2.png)
+![Screenshot Output Unguided 2](ss/unguided3.png)
+![Screenshot Output Unguided 2](ss/unguided4.png)
 
 
 penjelasan  unguided 2
