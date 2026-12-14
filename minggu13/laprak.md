@@ -909,12 +909,10 @@ int main()
 
 ### Output Guided 1 :
 
-![Screenshot Output Unguided]()
-![Screenshot Output Unguided]()
-![Screenshot Output Unguided]()
+![Screenshot Output Unguided](ss/unguided1.png)
 
 penjelasan guided 1
-
+Output menampilkan pesan setiap kali node ditambahkan, lalu struktur awal menu: Makanan Berat berisi Nasi Goreng Spesial dan Ayam Bakar Madu, Minuman berisi Jus Alpukat dan Es Teh Manis, dan Dessert berisi Puding Coklat. Urutan Jus Alpukat sebelum Es Teh Manis terjadi karena Jus Alpukat dimasukkan dengan insertFirstChild(). Pada pengujian pencarian, ID K02 dan M01 ditemukan lengkap dengan posisinya, sedangkan X99 menghasilkan pesan "tidak ditemukan". Setelah update, kategori Dessert menjadi "Makanan Penutup" dan Nasi Goreng Spesial menjadi "Nasgor Gila" dengan harga 28000. Setelah proses delete, Jus Alpukat dan kategori Makanan Penutup beserta Puding Coklat tidak muncul lagi di struktur akhir.
 
 
 ## Unguided 
@@ -1438,7 +1436,7 @@ int main() {
 
 penjelasan unguided 1
 
-Program ini
+Program ini Output awal menampilkan induk 1 dengan 3 anak (11 12 13), induk 2 tanpa anak (-), dan induk 3 dengan 2 anak (31 32), serta jumlah induk 3. Setelah delLastAnak(), anak 13 hilang sehingga induk 1 hanya punya 11 dan 12. Setelah delP(L, 1), induk 1 beserta anak-anaknya tidak muncul lagi dan tersisa induk 2 dan 3. Program menampilkan bahwa anak 32 pada induk 3 ditemukan, dan setelah delAll() output menjadi "List induk kosong".
 
 ### 2. Buatlah ADT Multi Linked list sebagai berikut di dalam file "circularlist.h":
 
@@ -1728,15 +1726,21 @@ int main()
     return 0;
 }
 ```
-#komen
 
-### Output Unguided 3 :
+### Output Unguided 2 :
 
-##### Output 1
-![Screenshot Output Unguided 1_1]()
+##### Output 2
+![Screenshot Output Unguided 2](ss/unguided2)
+![Screenshot Output Unguided 2](ss/unguided3)
+![Screenshot Output Unguided 2](ss/unguided4)
+
+
+penjelasan  unguided 2
+Setelah semua insert, urutan list adalah Ali, Bobi, Hilmi, Danu, Eli, Fahmi, Gita, Cindi, dengan setiap data menampilkan Nama, NIM, L/P, dan IPK. Pada pengujian delete, deleteFirst() menghapus Ali, deleteLast() menghapus Cindi, dan deleteAfter() setelah Danu menghapus Eli. List akhir berisi Bobi, Hilmi, Danu, Fahmi, dan Gita. Pencarian NIM 99 menghasilkan "tidak ditemukan" karena NIM tersebut tidak ada di list.
+
 
 ## Kesimpulan
-Dari praktikum ini saya belajar bahwa rekursi bisa dipakai untuk menyelesaikan masalah dengan memanggil fungsi itu sendiri, asalkan ada base case sebagai kondisi berhenti. Hal ini terlihat pada fungsi `pangkat_2()` di Guided 1. Di Guided 2 dan Unguided, saya mengimplementasikan Binary Search Tree (BST) dengan linked list, di mana nilai yang lebih kecil ditaruh di kiri dan yang lebih besar di kanan. Lewat BST saya mempraktikkan operasi insert, search, dan delete, termasuk empat kasus penghapusan node: leaf, hanya anak kanan, hanya anak kiri, dan dua anak yang digantikan oleh successor. Pada Unguided 1 saya membuat ADT BST di `bstree.h`, dan data duplikat seperti angka 6 tidak ikut masuk ke tree. Pada Unguided 2 saya membuat fungsi untuk menghitung jumlah node, total nilai, dan kedalaman tree. Pada Unguided 3 saya menampilkan data dengan traversal PreOrder, InOrder, dan PostOrder, dan hasil InOrder selalu urut dari nilai terkecil ke terbesar. Hampir semua fungsi memakai rekursi, jadi kodenya lebih singkat tetapi saya harus teliti menentukan base case-nya. Konsep ini juga berkaitan dengan multi linked list, karena sama-sama menghubungkan beberapa node atau list lewat pointer secara dinamis.
+Dari praktikum ini saya belajar bahwa multi linked list adalah gabungan beberapa list yang saling berhubungan, yaitu list induk yang setiap elemennya memiliki list anak sendiri. Pada Guided 1 saya membuat multi linked list menu restoran dengan kategori sebagai induk dan makanan sebagai anak, lengkap dengan operasi insert, delete, find, dan update. Pada Unguided 1 saya mengimplementasikan seluruh fungsi multilist.h. Dari situ saya paham bahwa untuk menambah atau menghapus anak, induknya harus dicari dulu, dan ketika induk dihapus, semua anaknya juga harus ikut dihapus supaya tidak ada memori yang tertinggal. Pada Unguided 2 saya membuat circular linked list untuk data mahasiswa, di mana elemen terakhir selalu menunjuk ke elemen pertama. Konsekuensinya, penelusuran list memakai do-while sampai kembali ke First, dan kasus list kosong serta list satu elemen perlu ditangani khusus. Secara umum, praktikum ini melatih saya mengelola banyak pointer sekaligus (next, prev, first, last), jadi saya harus teliti agar tidak ada pointer yang terputus atau menggantung.
 
 ## Referensi
 [1] Latifah, F. (2016). "Penerapan Algoritma Pohon untuk Operasi Pengolahan dan Penyimpanan Data dalam Teknik Pemrograman". Jurnal Techno Nusa Mandiri, Vol. XIII, No. 2, hlm. 23-32. Diakses pada 7 Desember 2026 melalui https://media.neliti.com/media/publications/227384-penerapan-algorithma-pohon-untuk-operasi-cfabe76a.pdf
